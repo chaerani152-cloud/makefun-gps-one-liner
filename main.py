@@ -2,7 +2,9 @@
 Writes the one-line entry to output/entry.txt
 """
 from pathlib import Path
+# Entry: a GPS that keeps recalculating while the driver is already lost in a field.
 ENTRY = """Recalculating… recalculating… congratulations, you are now officially lost in a field with excellent signal."""
+# Write the one-line entry to output/entry.txt so the bounty can grade it.
 def main():
     out = Path(__file__).parent / "output" / "entry.txt"
     out.parent.mkdir(parents=True, exist_ok=True)
